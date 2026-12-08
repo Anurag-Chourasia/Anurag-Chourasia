@@ -98,6 +98,16 @@ My professional experience includes mobile applications for **banking and hospit
 </tr>
 </table>
 
+## 🧭 Architecture walkthroughs & demos
+
+Each guide explains the product flow, Clean Architecture + MVVM boundaries, file ownership, shared SPM contracts, and verification evidence. The linked screenshots and short recordings use deterministic Showcase fixtures.
+
+| App | Technical guide | Screenshot | Recording |
+| --- | --- | --- | --- |
+| [myTV](https://github.com/Anurag-Chourasia/myTV) | [Architecture & flows](https://github.com/Anurag-Chourasia/myTV/blob/feat/iOS-130-cross-app-sso/Docs/TechnicalOverview.md) | [PNG](https://github.com/Anurag-Chourasia/myTV/blob/feat/iOS-130-cross-app-sso/Docs/Media/mytv-showcase-iphone11-ios27.png) | [MP4](https://github.com/Anurag-Chourasia/myTV/blob/feat/iOS-130-cross-app-sso/Docs/Media/mytv-showcase-iphone11-ios27.mp4) |
+| [ShowBook](https://github.com/Anurag-Chourasia/ShowBook) | [Architecture & flows](https://github.com/Anurag-Chourasia/ShowBook/blob/feat/iOS-131-cross-app-sso/Docs/TechnicalOverview.md) | [PNG](https://github.com/Anurag-Chourasia/ShowBook/blob/feat/iOS-131-cross-app-sso/Docs/Media/showbook-showcase-iphone11-ios27.png) | [MP4](https://github.com/Anurag-Chourasia/ShowBook/blob/feat/iOS-131-cross-app-sso/Docs/Media/showbook-showcase-iphone11-ios27.mp4) |
+| [Motivation Daily](https://github.com/Anurag-Chourasia/MotivationDaily) | [Architecture & flows](https://github.com/Anurag-Chourasia/MotivationDaily/blob/feat/iOS-132-cross-app-sso/Docs/TechnicalOverview.md) | [PNG](https://github.com/Anurag-Chourasia/MotivationDaily/blob/feat/iOS-132-cross-app-sso/Docs/Media/motivation-showcase-iphone11-ios27.png) | [MP4](https://github.com/Anurag-Chourasia/MotivationDaily/blob/feat/iOS-132-cross-app-sso/Docs/Media/motivation-showcase-iphone11-ios27.mp4) |
+
 > **Code review starting point:** [myTV's architecture walkthrough](https://github.com/Anurag-Chourasia/myTV#2-architecture--folder-structure) — domain boundaries, composition, and dependency wiring.
 
 ---
