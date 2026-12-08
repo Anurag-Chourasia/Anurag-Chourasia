@@ -2,10 +2,10 @@
 
 # Anurag Chourasia
 
-### iOS Software Engineer
+### iOS Developer · 4.7+ Years
 **SwiftUI & UIKit · Modular Architecture · Accessible Design Systems · Test Automation**
 
-Building iOS experiences with **clear boundaries**, **reusable components**, and **testable behavior**.
+Hands-on iOS engineering with clear boundaries, reusable components, and testable behavior.
 
 <p>
 <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&amp;logo=swift&amp;logoColor=white" alt="Swift" />
@@ -27,6 +27,18 @@ Building iOS experiences with **clear boundaries**, **reusable components**, and
 
 ---
 
+## 🧭 Principal-minded engineering
+
+I bring system-level thinking to hands-on iOS work: define module contracts before
+integrations, keep dependencies flowing in one direction, account for failure
+and migration paths, and make quality gates part of delivery. The goal is
+software that teams can review, test, extend, and operate without depending on
+tribal knowledge.
+
+I build through collaboration: shared package interfaces, documented decisions,
+reviewable pull requests, focused test ownership, and clear handoffs between
+app, data, design, and infrastructure work.
+
 ## 👨‍💻 Engineering focus
 
 My professional experience includes mobile applications for **banking and hospitality** brands, including **Lloyds Bank, Halifax, Bank of Scotland, MBNA, and ITC Hotels**.
@@ -36,12 +48,12 @@ My professional experience includes mobile applications for **banking and hospit
 <td width="50%" valign="top">
 <h3>🏗️ Architecture & Reuse</h3>
 <p><strong>Clean Architecture · MVVM / MVVM-C · SPM</strong></p>
-<p>Clear dependency boundaries, explicit dependency injection, and shared Swift packages across portfolio apps.</p>
+<p>Explicit dependency injection, stable protocol boundaries, and shared Swift packages across portfolio apps.</p>
 </td>
 <td width="50%" valign="top">
 <h3>🎨 UI & Quality</h3>
 <p><strong>SwiftUI · Accessibility · Snapshot Testing</strong></p>
-<p>Token-driven components, adaptable interfaces, and automated checks for application behavior and visual regressions.</p>
+<p>Token-driven components, adaptable interfaces, and automated checks for app behavior and visual regressions.</p>
 </td>
 </tr>
 </table>
@@ -66,7 +78,7 @@ My professional experience includes mobile applications for **banking and hospit
 <p align="center"><strong>Book discovery & persistence</strong></p>
 <p>SwiftUI book discovery app with persistent data and adaptable catalog layouts.</p>
 <ul>
-<li><strong>Core Data</strong> persistence</li>
+<li><strong>Core Data</strong> persistence and migrations</li>
 <li><strong>MVVM</strong> & shared SPM components</li>
 <li><strong>Snapshot testing</strong> & offline fixtures</li>
 </ul>
@@ -75,18 +87,18 @@ My professional experience includes mobile applications for **banking and hospit
 <td width="33%" valign="top">
 <h3 align="center">💡 MotivationDaily</h3>
 <p align="center"><strong>Daily quotes & personalization</strong></p>
-<p>Daily quote app with favorites, themes, and multilingual content.</p>
+<p>Quote and wallpaper app with favorites, themes, and multilingual content.</p>
 <ul>
 <li><strong>SwiftUI & Combine</strong> state management</li>
 <li><strong>Localization</strong> & theming</li>
-<li><strong>Modular</strong> application structure</li>
+<li><strong>Offline cache</strong> & shareable quote cards</li>
 </ul>
 <p align="center"><a href="https://github.com/Anurag-Chourasia/MotivationDaily"><strong>Explore MotivationDaily →</strong></a></p>
 </td>
 </tr>
 </table>
 
-> **Code review starting point:** [myTV's architecture walkthrough](https://github.com/Anurag-Chourasia/myTV#2-architecture--design-principles) — domain boundaries, composition, and dependency wiring.
+> **Code review starting point:** [myTV's architecture walkthrough](https://github.com/Anurag-Chourasia/myTV#2-architecture--folder-structure) — domain boundaries, composition, and dependency wiring.
 
 ---
 
@@ -112,7 +124,7 @@ I maintain shared packages used across my portfolio apps. The goal is to make UI
 
 ## 🔍 Beyond the project overview
 
-- **Architecture:** [myTV's layer breakdown](https://github.com/Anurag-Chourasia/myTV#layer-breakdown) explains domain isolation, repository contracts, and composition-root wiring.
+- **Architecture:** [myTV's layer breakdown](https://github.com/Anurag-Chourasia/myTV#2-architecture--folder-structure) explains domain isolation, repository contracts, and composition-root wiring.
 - **Testing & automation:** [myTV's tooling catalogue](https://github.com/Anurag-Chourasia/myTV#4-scripts-tooling--automation-catalog) covers playback checks, snapshot baselines, and release fixture validation.
 - **Security regression testing:** [MotivationDaily PR #7](https://github.com/Anurag-Chourasia/MotivationDaily/pull/7) documents work on negative TLS test coverage.
 
